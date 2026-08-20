@@ -297,7 +297,7 @@ Manage your availability at [Google Calendar > Appointment schedules](https://ca
 ## Security
 
 1. There are **no secret keys** in this repository. The only credential-like value is the Web3Forms Access Key, which is public by design and only works for receiving form submissions to the configured inbox.
-2. `.env` (left from an older server version) is git-ignored and must never be committed. If those keys were ever exposed, rotate them.
+2. If you ever commit credentials (API keys, tokens) or track secrets in your Git history, rotate them immediately and purge the history.
 3. Production headers disable MIME sniffing and add a strict referrer policy.
 
 ---
