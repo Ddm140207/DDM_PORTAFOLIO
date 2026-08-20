@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# El sitemap vive solo cuando el sitio está publicado:
+Sitemap: https://ddm.ntksolutions.com/sitemap.xml

@@ -1,0 +1,31 @@
+# DIEGO_ARCHITECT_V1.0 - Diego Díaz Montero
+
+> Data Science & AI Architect from Heredia, Costa Rica. Open to work.
+> 19 years old · B.S. Data Science & AI at Lead University (expected 2026).
+
+## Who
+Founder of **NTK Solutions** (AI-driven data pipelines for enterprise clients), co-founder of **MIMIC** (predictive models + semantic search), Ambassador & Founder at **LEAD Forge** (tech community, hackathons, mentoring).
+
+## Stack
+Python, SQL (advanced) · TypeScript, R (intermediate) · PyTorch, TensorFlow, Scikit-Learn, LangChain, agentic AI, LLMs · ETL, data warehousing, vector databases (Pinecone, Chroma) · PostgreSQL, MongoDB · AWS, GCP · Docker, Kubernetes, CI/CD (GitHub Actions).
+
+## Projects
+- QuantMark — quant analysis platform with ML market trends (Python/Pandas/Kafka) · github.com/Ddm140207/QuantMark
+- FastVibe — recommendation engine, collaborative filtering + deep learning (PyTorch/Redis/FastAPI)
+- PawCare+ — AI veterinary diagnostics, computer vision + NLP (OpenCV/LLMs/React)
+- Table Tap! — smart restaurant management, predictive analytics (Node.js/SQL/Scikit)
+- Promptary — github.com/Ddm140207/Promptary
+
+## Pages
+- About / portfolio: https://ddm.ntksolutions.com/
+- Socials / link-in-bio: https://ddm.ntksolutions.com/socials.html
+- Contact + session booking: https://ddm.ntksolutions.com/contact.html
+
+## Contact
+- Email: contact@ntksolutions.com
+- GitHub: github.com/Ddm140207
+- LinkedIn: linkedin.com/in/diego-diaz-montero-0ab275347
+- Companies: ntksolutions.com · mimic-ia.com
+
+## Vision
+Trajectory from data engineering → AI architecture → software product → Chief Data Officer, driving enterprise-wide AI adoption.

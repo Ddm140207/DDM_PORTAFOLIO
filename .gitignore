@@ -1,0 +1,18 @@
+# Nunca subas esto a un repo público:
+node_modules/
+.env
+resend table api.txt
+test key open.txt
+npm-debug.log*
+.DS_Store
+*.log
+
+# Local opencode config & clawd demo pages (no seed in this repo)
+.opencode/
+clawd-chef-idle.html
+clawd-grad-idle.html
+clawd-idle.html
+
+# Firebase locals
+.firebase/
+firebase-debug.log
