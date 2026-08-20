@@ -377,19 +377,29 @@ body.socials{min-height:100vh;display:flex;flex-direction:column}
 
 /* ============ SMALL SCREENS (mobile / tablet) ============ */
 @media(max-width:640px){
-  :root{--margin:16px;--gap:14px}
-  nav{padding:0 10px}
-  .nav-pill{gap:10px;padding:8px 10px;width:100%;max-width:100%}
+  :root{--margin:20px;--gap:16px}
+  body{line-height:1.7}
+  nav{padding:0 12px}
+  .nav-pill{gap:12px;padding:9px 14px;width:100%;max-width:100%}
   .nav-links{display:none}
-  .brand{font-size:12px;padding-right:10px}
-  .nav-actions{padding-left:10px;gap:6px}
-  .hero{min-height:0;padding-top:110px}
-  .hero-grid{gap:28px}
+  .brand{font-size:12px;padding-right:12px}
+  .nav-actions{padding-left:12px;gap:8px}
+  .nav-term{padding:9px 12px}
+  .hero{min-height:0;padding-top:clamp(120px,16vh,150px);padding-bottom:clamp(52px,8vh,72px)}
+  .hero-grid{gap:34px}
   .hero .roles{min-height:auto;font-size:13px}
-  .id-card{padding:24px 20px}
-  .stack-card{padding:24px 18px}
-  .tool-card{padding:22px 16px}
-  .tool-logo{width:68px;height:68px}
+  .hero .bio{font-size:16.5px}
+  .hero .ctas{gap:12px}
+  .hero .ctas .btn{flex:1 1 46%;justify-content:center;min-height:50px}
+  section.wrap{padding:clamp(92px,13vh,132px) var(--margin)}
+  .section-head{margin-bottom:clamp(32px,7vw,44px)}
+  .id-card{padding:26px 22px}
+  .stack-card{padding:26px 20px}
+  .tool-card{padding:24px 18px}
+  .tst-card{padding:26px 22px}
+  .stat-card{padding:22px 20px}
+  .collab-col{padding:30px 22px}
+  .btn{min-height:48px}
   .chat-sugs{padding-bottom:56px}
   .chat-in{flex-wrap:wrap}
   .chat-in .btn{width:100%;justify-content:center}
@@ -403,6 +413,8 @@ body.socials{min-height:100vh;display:flex;flex-direction:column}
   .term-ps1{font-size:12px}
   .tl-when{white-space:normal}
   .gcal-frame{height:clamp(440px,60vh,560px)}
+  .linkpod{min-height:60px}
+  .page-head{padding-top:clamp(120px,16vh,150px)}
 }
 @media(max-width:380px){
   .display{font-size:clamp(34px,10vw,44px)}
