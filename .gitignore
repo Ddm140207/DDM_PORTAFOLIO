@@ -16,6 +16,3 @@ clawd-idle.html
 # Firebase locals
 .firebase/
 firebase-debug.log
-
-# Screenshots generados (se sirven desde el sitio, no van al repo)
-screenshots/
